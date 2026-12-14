@@ -1,0 +1,227 @@
+{
+  "dataset_name": "WHO/BIS Calibrated Water Quality Corpus (8,540 samples)",
+  "dataset_source": "physically-grounded-synthetic-seed42+synthetic-topup-seed123",
+  "n_samples": 8540,
+  "n_rows": 8540,
+  "n_features": 9,
+  "trained_at": "2026-12-14T23:34:18.305297+00:00",
+  "features": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ],
+  "overall": {
+    "roc_auc": 0.8353,
+    "f1": 0.7253,
+    "brier_score": 0.1639,
+    "accuracy": 0.7529
+  },
+  "test_metrics": {
+    "roc_auc": 0.8353,
+    "f1": 0.7253,
+    "brier_score": 0.1639,
+    "accuracy": 0.7529
+  },
+  "missingness_resilience": [
+    {
+      "missing_pct": 0,
+      "label": "0% Missing",
+      "roc_auc": 0.8353,
+      "f1": 0.7253,
+      "brier_score": 0.1639,
+      "accuracy": 0.7529
+    },
+    {
+      "missing_pct": 20,
+      "label": "20% Missing",
+      "roc_auc": 0.8229,
+      "f1": 0.7198,
+      "brier_score": 0.1698,
+      "accuracy": 0.7488
+    },
+    {
+      "missing_pct": 40,
+      "label": "40% Missing",
+      "roc_auc": 0.804,
+      "f1": 0.7025,
+      "brier_score": 0.1784,
+      "accuracy": 0.7307
+    },
+    {
+      "missing_pct": 60,
+      "label": "60% Missing",
+      "roc_auc": 0.7755,
+      "f1": 0.6667,
+      "brier_score": 0.1908,
+      "accuracy": 0.7026
+    },
+    {
+      "missing_pct": 80,
+      "label": "80% Missing",
+      "roc_auc": 0.7103,
+      "f1": 0.5679,
+      "brier_score": 0.2129,
+      "accuracy": 0.6499
+    }
+  ],
+  "degradation_by_missingness": {
+    "0pct_missing": {
+      "roc_auc": 0.8353,
+      "f1": 0.7253,
+      "brier_score": 0.1639,
+      "accuracy": 0.7529
+    },
+    "20pct_missing": {
+      "roc_auc": 0.8229,
+      "f1": 0.7198,
+      "brier_score": 0.1698,
+      "accuracy": 0.7488
+    },
+    "40pct_missing": {
+      "roc_auc": 0.804,
+      "f1": 0.7025,
+      "brier_score": 0.1784,
+      "accuracy": 0.7307
+    },
+    "60pct_missing": {
+      "roc_auc": 0.7755,
+      "f1": 0.6667,
+      "brier_score": 0.1908,
+      "accuracy": 0.7026
+    },
+    "80pct_missing": {
+      "roc_auc": 0.7103,
+      "f1": 0.5679,
+      "brier_score": 0.2129,
+      "accuracy": 0.6499
+    }
+  },
+  "calibration_entries": [
+    {
+      "bin_mean_predicted": 0.0473,
+      "fraction_of_positives": 0.033,
+      "ideal": 0.0473
+    },
+    {
+      "bin_mean_predicted": 0.1557,
+      "fraction_of_positives": 0.0663,
+      "ideal": 0.1557
+    },
+    {
+      "bin_mean_predicted": 0.2506,
+      "fraction_of_positives": 0.2642,
+      "ideal": 0.2506
+    },
+    {
+      "bin_mean_predicted": 0.3485,
+      "fraction_of_positives": 0.3313,
+      "ideal": 0.3485
+    },
+    {
+      "bin_mean_predicted": 0.4541,
+      "fraction_of_positives": 0.5211,
+      "ideal": 0.4541
+    },
+    {
+      "bin_mean_predicted": 0.5533,
+      "fraction_of_positives": 0.5769,
+      "ideal": 0.5533
+    },
+    {
+      "bin_mean_predicted": 0.6539,
+      "fraction_of_positives": 0.6537,
+      "ideal": 0.6539
+    },
+    {
+      "bin_mean_predicted": 0.7543,
+      "fraction_of_positives": 0.77,
+      "ideal": 0.7543
+    },
+    {
+      "bin_mean_predicted": 0.8295,
+      "fraction_of_positives": 0.8571,
+      "ideal": 0.8295
+    },
+    {
+      "bin_mean_predicted": 0.9071,
+      "fraction_of_positives": 1.0,
+      "ideal": 0.9071
+    }
+  ],
+  "calibration_curve": [
+    {
+      "bin_mean_predicted": 0.0473,
+      "fraction_of_positives": 0.033,
+      "ideal": 0.0473
+    },
+    {
+      "bin_mean_predicted": 0.1557,
+      "fraction_of_positives": 0.0663,
+      "ideal": 0.1557
+    },
+    {
+      "bin_mean_predicted": 0.2506,
+      "fraction_of_positives": 0.2642,
+      "ideal": 0.2506
+    },
+    {
+      "bin_mean_predicted": 0.3485,
+      "fraction_of_positives": 0.3313,
+      "ideal": 0.3485
+    },
+    {
+      "bin_mean_predicted": 0.4541,
+      "fraction_of_positives": 0.5211,
+      "ideal": 0.4541
+    },
+    {
+      "bin_mean_predicted": 0.5533,
+      "fraction_of_positives": 0.5769,
+      "ideal": 0.5533
+    },
+    {
+      "bin_mean_predicted": 0.6539,
+      "fraction_of_positives": 0.6537,
+      "ideal": 0.6539
+    },
+    {
+      "bin_mean_predicted": 0.7543,
+      "fraction_of_positives": 0.77,
+      "ideal": 0.7543
+    },
+    {
+      "bin_mean_predicted": 0.8295,
+      "fraction_of_positives": 0.8571,
+      "ideal": 0.8295
+    },
+    {
+      "bin_mean_predicted": 0.9071,
+      "fraction_of_positives": 1.0,
+      "ideal": 0.9071
+    }
+  ],
+  "weights": {
+    "hgb": 0.4,
+    "et": 0.55,
+    "rf": 0.05
+  },
+  "weight_optimization": {
+    "oof_brier_score": 0.1669,
+    "oof_roc_auc": 0.8285,
+    "objective": "minimize OOF Brier score, ROC-AUC tie-break"
+  },
+  "raw_booster": "HistGradientBoostingClassifier",
+  "models": [
+    "HistGradientBoostingClassifier (tuned, native NaN)",
+    "ExtraTreesClassifier + IterativeImputer",
+    "RandomForestClassifier + IterativeImputer"
+  ],
+  "calibration_method": "isotonic (CalibratedClassifierCV cv=3 per model)",
+  "prevalence_potable": 0.4383
+}

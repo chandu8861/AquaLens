@@ -1,0 +1,13 @@
+site_name,water_type,ph,Turbidity,Solids,Hardness,Chloramines,Sulfate,Conductivity,Organic_carbon,Trihalomethanes,Nitrate,Fluoride,Arsenic
+Citizen Strip - Home Tap (BTM),drinking,,,312,,,85,480,1.5,5,9,,0.002
+Citizen Strip - Overhead Tank (HSR),municipal,7.2,,,,1.5,70,420,1.5,,,0.9,0.004
+Rain Barrel Sample (Peenya),surface,7.1,,410,180,0.4,95,,,5,,1.1,
+Borewell Strip - KR Puram,groundwater,,0.9,455,,0.0,,700,1.5,,,1.1,
+Lake Edge Dip - Kaikondrahalli,surface,6.9,9,942,,,210,,,,41,,0.004
+Well Water - Attibele,groundwater,6.1,,,380,,,,8.5,5,,1.8,0.012
+School RO Outlet (Whitefield),drinking,6.7,,,,0.0,,,2.4,5,,1.0,0.004
+Stream Dip - Turahalli Forest,surface,,6,699,230,,,1075,,,,,0.004
+Apartment Sump (Bellandur),municipal,7.0,,637,200,,,,1.9,,,,0.004
+Open Well - Jigani,groundwater,7.4,,377,,,110,,,5,12,,
+Temple Tank Edge (Basavanagudi),surface,5.8,,,520,,,,,5,,1.0,
+Home Tap - Rajajinagar,drinking,7.4,,,,,150,890,1.5,5,18,,0.006

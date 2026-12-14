@@ -1,0 +1,18 @@
+Real photographs downloaded from Wikimedia Commons (free licenses).
+See each file page for the exact license and author attribution.
+
+01_clear_drinking_water.jpg
+  source: https://commons.wikimedia.org/wiki/Special:FilePath/Crystal%20clear%20water.jpg?width=1600
+  file page: File:Crystal clear water.jpg (Wikimedia Commons, see page for license)
+
+02_algal_bloom_lake.jpg
+  source: https://commons.wikimedia.org/wiki/Special:FilePath/Lily-Covered%20Pond.jpg?width=1600
+  file page: File:Lily-Covered Pond.jpg (Wikimedia Commons, see page for license)
+
+03_turbid_muddy_river.jpg
+  source: https://commons.wikimedia.org/wiki/Special:FilePath/2010%20Flooding%20in%20Rockhampton%20Queensland.jpg?width=1600
+  file page: File:2010 Flooding in Rockhampton Queensland.jpg (Wikimedia Commons, see page for license)
+
+04_water_test_strip.jpg
+  source: https://commons.wikimedia.org/wiki/Special:FilePath/2022%20container%20of%206%20in%201%20water%20testing%20strips%20by%20Tetra%20GmbH%20Germany.jpg?width=1600
+  file page: File:2022 container of 6 in 1 water testing strips by Tetra GmbH Germany.jpg (Wikimedia Commons, see page for license)

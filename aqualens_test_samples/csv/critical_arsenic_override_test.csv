@@ -1,0 +1,6 @@
+site_name,water_type,ph,Turbidity,Solids,Hardness,Chloramines,Sulfate,Conductivity,Organic_carbon,Trihalomethanes,Nitrate,Fluoride,Arsenic
+Crystal-Clear Borewell (Arsenic Belt),groundwater,7.4,1.1,403,170,,120,620,,,72,1.2,0.045
+Safe Municipal Tap (Control),drinking,7.3,0.8,306,145,1.8,85,470,,,9,1.0,0.002
+High-Nitrate Farm Borewell,groundwater,7.6,2.2,637,260,,210,980,,,88,1.6,0.004
+Iron-Rich Well (Orange Cast),groundwater,6.9,6,546,300,,150,840,,,18,,0.009
+Saline Coastal Borewell,groundwater,7.8,3.5,2015,590,,380,3100,,,26,,

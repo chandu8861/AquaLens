@@ -1,0 +1,6315 @@
+{
+  "n_samples": 1260,
+  "n_sources": 36,
+  "classes": [
+    "clear_water",
+    "mild_turbidity",
+    "heavy_mud_sediment",
+    "algal_bloom_scum",
+    "black_sewage_effluent",
+    "foam_oil_debris"
+  ],
+  "samples": [
+    {
+      "file": "clear_water/clear_water_07__orig.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug00.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug01.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug02.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug03.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug04.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug05.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug06.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug07.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug08.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug09.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug10.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug11.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug12.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug13.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug14.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug15.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug16.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug17.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug18.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug19.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug20.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug21.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug22.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug23.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug24.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug25.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug26.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug27.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug28.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug29.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug30.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug31.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug32.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_07__aug33.jpg",
+      "class": "clear_water",
+      "group": "clear_water_07"
+    },
+    {
+      "file": "clear_water/clear_water_08__orig.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug00.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug01.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug02.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug03.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug04.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug05.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug06.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug07.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug08.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug09.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug10.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug11.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug12.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug13.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug14.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug15.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug16.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug17.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug18.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug19.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug20.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug21.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug22.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug23.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug24.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug25.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug26.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug27.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug28.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug29.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug30.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug31.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug32.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_08__aug33.jpg",
+      "class": "clear_water",
+      "group": "clear_water_08"
+    },
+    {
+      "file": "clear_water/clear_water_09__orig.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug00.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug01.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug02.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug03.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug04.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug05.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug06.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug07.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug08.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug09.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug10.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug11.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug12.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug13.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug14.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug15.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug16.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug17.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug18.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug19.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug20.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug21.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug22.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug23.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug24.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug25.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug26.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug27.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug28.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug29.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug30.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug31.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug32.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_09__aug33.jpg",
+      "class": "clear_water",
+      "group": "clear_water_09"
+    },
+    {
+      "file": "clear_water/clear_water_10__orig.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug00.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug01.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug02.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug03.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug04.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug05.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug06.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug07.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug08.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug09.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug10.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug11.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug12.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug13.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug14.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug15.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug16.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug17.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug18.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug19.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug20.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug21.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug22.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug23.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug24.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug25.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug26.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug27.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug28.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug29.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug30.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug31.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug32.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_10__aug33.jpg",
+      "class": "clear_water",
+      "group": "clear_water_10"
+    },
+    {
+      "file": "clear_water/clear_water_11__orig.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug00.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug01.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug02.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug03.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug04.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug05.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug06.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug07.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug08.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug09.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug10.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug11.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug12.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug13.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug14.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug15.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug16.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug17.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug18.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug19.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug20.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug21.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug22.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug23.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug24.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug25.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug26.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug27.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug28.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug29.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug30.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug31.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug32.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_11__aug33.jpg",
+      "class": "clear_water",
+      "group": "clear_water_11"
+    },
+    {
+      "file": "clear_water/clear_water_12__orig.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug00.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug01.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug02.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug03.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug04.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug05.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug06.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug07.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug08.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug09.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug10.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug11.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug12.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug13.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug14.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug15.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug16.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug17.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug18.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug19.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug20.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug21.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug22.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug23.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug24.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug25.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug26.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug27.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug28.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug29.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug30.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug31.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug32.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "clear_water/clear_water_12__aug33.jpg",
+      "class": "clear_water",
+      "group": "clear_water_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__orig.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug00.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug01.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug02.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug03.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug04.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug05.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug06.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug07.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug08.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug09.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug10.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug11.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug12.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug13.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug14.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug15.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug16.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug17.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug18.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug19.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug20.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug21.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug22.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug23.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug24.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug25.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug26.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug27.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug28.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug29.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug30.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug31.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug32.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_07__aug33.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_07"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__orig.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug00.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug01.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug02.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug03.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug04.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug05.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug06.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug07.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug08.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug09.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug10.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug11.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug12.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug13.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug14.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug15.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug16.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug17.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug18.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug19.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug20.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug21.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug22.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug23.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug24.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug25.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug26.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug27.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug28.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug29.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug30.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug31.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug32.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_08__aug33.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_08"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__orig.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug00.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug01.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug02.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug03.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug04.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug05.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug06.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug07.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug08.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug09.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug10.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug11.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug12.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug13.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug14.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug15.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug16.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug17.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug18.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug19.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug20.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug21.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug22.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug23.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug24.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug25.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug26.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug27.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug28.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug29.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug30.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug31.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug32.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_09__aug33.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_09"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__orig.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug00.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug01.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug02.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug03.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug04.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug05.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug06.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug07.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug08.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug09.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug10.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug11.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug12.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug13.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug14.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug15.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug16.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug17.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug18.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug19.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug20.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug21.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug22.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug23.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug24.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug25.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug26.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug27.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug28.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug29.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug30.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug31.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug32.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_10__aug33.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_10"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__orig.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug00.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug01.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug02.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug03.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug04.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug05.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug06.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug07.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug08.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug09.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug10.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug11.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug12.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug13.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug14.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug15.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug16.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug17.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug18.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug19.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug20.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug21.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug22.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug23.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug24.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug25.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug26.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug27.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug28.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug29.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug30.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug31.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug32.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_12__aug33.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_12"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__orig.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug00.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug01.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug02.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug03.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug04.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug05.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug06.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug07.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug08.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug09.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug10.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug11.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug12.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug13.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug14.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug15.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug16.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug17.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug18.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug19.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug20.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug21.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug22.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug23.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug24.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug25.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug26.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug27.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug28.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug29.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug30.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug31.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug32.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "mild_turbidity/mild_turbidity_11__aug33.jpg",
+      "class": "mild_turbidity",
+      "group": "mild_turbidity_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__orig.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug00.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug01.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug02.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug03.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug04.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug05.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug06.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug07.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug08.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug09.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug10.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug11.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug12.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug13.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug14.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug15.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug16.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug17.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug18.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug19.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug20.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug21.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug22.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug23.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug24.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug25.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug26.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug27.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug28.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug29.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug30.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug31.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug32.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_07__aug33.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_07"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__orig.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug00.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug01.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug02.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug03.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug04.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug05.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug06.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug07.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug08.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug09.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug10.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug11.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug12.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug13.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug14.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug15.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug16.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug17.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug18.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug19.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug20.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug21.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug22.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug23.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug24.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug25.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug26.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug27.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug28.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug29.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug30.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug31.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug32.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_08__aug33.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_08"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__orig.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug00.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug01.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug02.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug03.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug04.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug05.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug06.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug07.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug08.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug09.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug10.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug11.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug12.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug13.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug14.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug15.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug16.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug17.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug18.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug19.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug20.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug21.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug22.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug23.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug24.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug25.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug26.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug27.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug28.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug29.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug30.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug31.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug32.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_09__aug33.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_09"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__orig.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug00.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug01.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug02.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug03.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug04.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug05.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug06.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug07.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug08.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug09.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug10.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug11.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug12.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug13.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug14.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug15.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug16.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug17.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug18.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug19.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug20.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug21.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug22.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug23.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug24.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug25.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug26.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug27.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug28.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug29.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug30.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug31.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug32.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_10__aug33.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_10"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__orig.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug00.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug01.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug02.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug03.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug04.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug05.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug06.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug07.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug08.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug09.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug10.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug11.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug12.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug13.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug14.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug15.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug16.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug17.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug18.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug19.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug20.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug21.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug22.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug23.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug24.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug25.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug26.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug27.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug28.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug29.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug30.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug31.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug32.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_11__aug33.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_11"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__orig.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug00.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug01.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug02.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug03.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug04.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug05.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug06.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug07.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug08.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug09.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug10.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug11.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug12.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug13.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug14.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug15.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug16.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug17.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug18.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug19.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug20.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug21.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug22.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug23.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug24.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug25.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug26.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug27.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug28.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug29.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug30.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug31.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug32.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "heavy_mud_sediment/heavy_mud_sediment_12__aug33.jpg",
+      "class": "heavy_mud_sediment",
+      "group": "heavy_mud_sediment_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__orig.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug00.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug01.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug02.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug03.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug04.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug05.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug06.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug07.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug08.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug09.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug10.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug11.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug12.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug13.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug14.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug15.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug16.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug17.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug18.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug19.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug20.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug21.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug22.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug23.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug24.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug25.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug26.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug27.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug28.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug29.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug30.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug31.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug32.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_07__aug33.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_07"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__orig.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug00.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug01.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug02.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug03.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug04.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug05.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug06.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug07.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug08.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug09.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug10.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug11.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug12.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug13.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug14.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug15.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug16.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug17.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug18.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug19.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug20.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug21.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug22.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug23.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug24.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug25.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug26.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug27.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug28.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug29.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug30.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug31.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug32.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_08__aug33.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_08"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__orig.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug00.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug01.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug02.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug03.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug04.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug05.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug06.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug07.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug08.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug09.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug10.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug11.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug12.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug13.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug14.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug15.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug16.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug17.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug18.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug19.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug20.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug21.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug22.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug23.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug24.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug25.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug26.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug27.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug28.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug29.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug30.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug31.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug32.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_09__aug33.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_09"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__orig.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug00.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug01.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug02.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug03.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug04.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug05.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug06.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug07.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug08.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug09.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug10.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug11.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug12.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug13.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug14.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug15.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug16.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug17.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug18.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug19.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug20.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug21.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug22.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug23.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug24.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug25.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug26.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug27.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug28.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug29.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug30.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug31.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug32.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_10__aug33.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_10"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__orig.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug00.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug01.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug02.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug03.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug04.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug05.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug06.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug07.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug08.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug09.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug10.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug11.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug12.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug13.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug14.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug15.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug16.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug17.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug18.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug19.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug20.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug21.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug22.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug23.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug24.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug25.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug26.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug27.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug28.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug29.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug30.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug31.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug32.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_12__aug33.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_12"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__orig.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug00.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug01.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug02.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug03.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug04.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug05.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug06.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug07.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug08.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug09.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug10.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug11.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug12.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug13.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug14.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug15.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug16.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug17.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug18.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug19.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug20.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug21.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug22.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug23.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug24.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug25.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug26.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug27.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug28.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug29.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug30.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug31.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug32.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "algal_bloom_scum/algal_bloom_scum_13__aug33.jpg",
+      "class": "algal_bloom_scum",
+      "group": "algal_bloom_scum_13"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__orig.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug00.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug01.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug02.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug03.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug04.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug05.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug06.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug07.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug08.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug09.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug10.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug11.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug12.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug13.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug14.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug15.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug16.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug17.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug18.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug19.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug20.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug21.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug22.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug23.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug24.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug25.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug26.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug27.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug28.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug29.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug30.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug31.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug32.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_02__aug33.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_02"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__orig.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug00.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug01.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug02.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug03.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug04.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug05.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug06.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug07.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug08.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug09.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug10.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug11.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug12.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug13.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug14.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug15.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug16.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug17.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug18.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug19.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug20.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug21.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug22.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug23.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug24.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug25.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug26.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug27.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug28.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug29.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug30.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug31.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug32.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_08__aug33.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_08"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__orig.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug00.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug01.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug02.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug03.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug04.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug05.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug06.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug07.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug08.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug09.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug10.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug11.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug12.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug13.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug14.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug15.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug16.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug17.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug18.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug19.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug20.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug21.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug22.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug23.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug24.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug25.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug26.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug27.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug28.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug29.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug30.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug31.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug32.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_09__aug33.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_09"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__orig.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug00.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug01.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug02.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug03.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug04.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug05.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug06.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug07.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug08.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug09.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug10.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug11.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug12.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug13.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug14.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug15.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug16.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug17.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug18.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug19.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug20.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug21.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug22.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug23.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug24.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug25.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug26.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug27.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug28.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug29.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug30.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug31.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug32.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_11__aug33.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_11"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__orig.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug00.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug01.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug02.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug03.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug04.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug05.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug06.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug07.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug08.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug09.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug10.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug11.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug12.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug13.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug14.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug15.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug16.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug17.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug18.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug19.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug20.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug21.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug22.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug23.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug24.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug25.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug26.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug27.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug28.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug29.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug30.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug31.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug32.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_12__aug33.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_12"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__orig.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug00.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug01.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug02.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug03.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug04.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug05.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug06.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug07.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug08.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug09.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug10.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug11.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug12.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug13.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug14.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug15.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug16.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug17.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug18.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug19.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug20.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug21.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug22.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug23.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug24.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug25.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug26.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug27.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug28.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug29.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug30.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug31.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug32.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "black_sewage_effluent/black_sewage_effluent_10__aug33.jpg",
+      "class": "black_sewage_effluent",
+      "group": "black_sewage_effluent_10"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__orig.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug00.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug01.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug02.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug03.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug04.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug05.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug06.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug07.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug08.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug09.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug10.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug11.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug12.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug13.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug14.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug15.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug16.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug17.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug18.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug19.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug20.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug21.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug22.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug23.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug24.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug25.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug26.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug27.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug28.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug29.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug30.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug31.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug32.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_01__aug33.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_01"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__orig.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug00.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug01.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug02.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug03.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug04.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug05.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug06.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug07.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug08.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug09.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug10.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug11.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug12.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug13.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug14.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug15.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug16.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug17.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug18.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug19.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug20.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug21.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug22.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug23.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug24.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug25.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug26.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug27.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug28.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug29.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug30.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug31.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug32.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_02__aug33.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_02"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__orig.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug00.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug01.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug02.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug03.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug04.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug05.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug06.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug07.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug08.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug09.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug10.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug11.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug12.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug13.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug14.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug15.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug16.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug17.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug18.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug19.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug20.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug21.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug22.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug23.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug24.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug25.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug26.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug27.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug28.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug29.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug30.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug31.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug32.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_14__aug33.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_14"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__orig.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug00.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug01.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug02.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug03.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug04.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug05.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug06.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug07.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug08.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug09.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug10.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug11.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug12.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug13.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug14.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug15.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug16.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug17.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug18.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug19.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug20.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug21.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug22.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug23.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug24.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug25.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug26.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug27.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug28.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug29.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug30.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug31.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug32.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_15__aug33.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_15"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__orig.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug00.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug01.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug02.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug03.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug04.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug05.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug06.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug07.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug08.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug09.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug10.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug11.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug12.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug13.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug14.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug15.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug16.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug17.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug18.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug19.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug20.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug21.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug22.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug23.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug24.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug25.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug26.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug27.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug28.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug29.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug30.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug31.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug32.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_16__aug33.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_16"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__orig.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug00.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug01.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug02.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug03.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug04.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug05.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug06.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug07.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug08.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug09.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug10.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug11.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug12.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug13.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug14.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug15.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug16.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug17.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug18.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug19.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug20.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug21.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug22.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug23.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug24.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug25.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug26.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug27.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug28.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug29.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug30.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug31.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug32.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    },
+    {
+      "file": "foam_oil_debris/foam_oil_debris_17__aug33.jpg",
+      "class": "foam_oil_debris",
+      "group": "foam_oil_debris_17"
+    }
+  ],
+  "split_policy": "GroupShuffleSplit by source image (group field); never split a source across train/val."
+}

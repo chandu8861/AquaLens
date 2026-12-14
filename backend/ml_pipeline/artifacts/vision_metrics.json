@@ -1,0 +1,130 @@
+{
+  "backbone": "torchvision/mobilenet_v3_small",
+  "classes": [
+    "clear_water",
+    "mild_turbidity",
+    "heavy_mud_sediment",
+    "algal_bloom_scum",
+    "black_sewage_effluent",
+    "foam_oil_debris"
+  ],
+  "accuracy": 0.3746,
+  "macro_f1": 0.3795,
+  "per_class": {
+    "clear_water": {
+      "precision": 0.4171,
+      "recall": 0.419,
+      "f1": 0.4181,
+      "support": 210
+    },
+    "mild_turbidity": {
+      "precision": 0.2581,
+      "recall": 0.3048,
+      "f1": 0.2795,
+      "support": 210
+    },
+    "heavy_mud_sediment": {
+      "precision": 0.4793,
+      "recall": 0.5524,
+      "f1": 0.5133,
+      "support": 210
+    },
+    "algal_bloom_scum": {
+      "precision": 0.4184,
+      "recall": 0.3905,
+      "f1": 0.4039,
+      "support": 210
+    },
+    "black_sewage_effluent": {
+      "precision": 0.6633,
+      "recall": 0.3095,
+      "f1": 0.4221,
+      "support": 210
+    },
+    "foam_oil_debris": {
+      "precision": 0.2151,
+      "recall": 0.2714,
+      "f1": 0.24,
+      "support": 210
+    }
+  },
+  "confusion_matrix": [
+    [
+      88,
+      30,
+      31,
+      11,
+      12,
+      38
+    ],
+    [
+      8,
+      64,
+      1,
+      38,
+      8,
+      91
+    ],
+    [
+      3,
+      17,
+      116,
+      29,
+      6,
+      39
+    ],
+    [
+      26,
+      46,
+      41,
+      82,
+      0,
+      15
+    ],
+    [
+      48,
+      47,
+      8,
+      17,
+      65,
+      25
+    ],
+    [
+      38,
+      44,
+      45,
+      19,
+      7,
+      57
+    ]
+  ],
+  "n_samples": 1260,
+  "n_sources": 36,
+  "n_train": 1260,
+  "n_val": 1260,
+  "n_folds": 5,
+  "feature_dim": 600,
+  "optical_features": [
+    "mean_r",
+    "mean_g",
+    "mean_b",
+    "mean_hue_deg",
+    "mean_saturation",
+    "mean_value",
+    "cie_l",
+    "cie_a",
+    "cie_b",
+    "fui_index",
+    "hue_angle_deg",
+    "turbidity_score",
+    "algal_area_pct",
+    "mean_ngrdi",
+    "mean_exg",
+    "dark_pixel_ratio",
+    "blackwater_index",
+    "foam_coverage_pct"
+  ],
+  "split_policy": "GroupKFold(5) by source image for honest OOF metrics; final deployment model refit on all sources after evaluation.",
+  "calibration": "CalibratedClassifierCV(HistGradientBoostingClassifier, isotonic, cv=3)",
+  "trained_at": "2026-12-13T05:27:47.665482+00:00"
+}

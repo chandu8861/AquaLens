@@ -1,0 +1,32 @@
+{
+  "weights": {
+    "hgb": 0.4,
+    "et": 0.55,
+    "rf": 0.05
+  },
+  "raw_booster": "HistGradientBoostingClassifier",
+  "models": [
+    "HistGradientBoostingClassifier",
+    "ExtraTreesClassifier+IterativeImputer",
+    "RandomForestClassifier+IterativeImputer"
+  ],
+  "features": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ],
+  "dataset_source": "physically-grounded-synthetic-seed42+synthetic-topup-seed123",
+  "n_rows": 8540,
+  "weight_optimization": {
+    "oof_brier_score": 0.1669,
+    "oof_roc_auc": 0.8285,
+    "objective": "minimize OOF Brier, AUC tie-break",
+    "grid_step": 0.05
+  }
+}

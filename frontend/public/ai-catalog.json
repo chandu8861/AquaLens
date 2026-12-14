@@ -1,0 +1,45 @@
+{
+  "name": "AquaLens",
+  "description": "Verifiable water intelligence platform aligned with UN SDG 6. Combines deterministic OpenCV optical analysis, a calibrated ML ensemble, and a WHO/BIS IS 10500:2012/EPA/CPCB regulatory engine to assess drinking-water safety, sealing every inspection into a SHA-256 hash-chained civic ledger with public no-login verification.",
+  "version": "1.0.0",
+  "url": "/",
+  "sdg_goals": [6, 3, 11, 14],
+  "regulatory_standards": ["WHO", "BIS IS 10500:2012", "US EPA", "CPCB"],
+  "pages": [
+    { "path": "/", "description": "Public landing page: capabilities, why water monitoring matters, and workspace previews." },
+    { "path": "/mission", "description": "Why early, verifiable water monitoring matters: cited public-health statistics and the Capture-Verify-Triage-Escalate workflow." },
+    { "path": "/login", "description": "Sign-in for Citizen, Researcher, and Administrator workspaces with guided demo credentials." },
+    { "path": "/verify/{record_id}", "description": "Public no-login verification of a sealed inspection: recomputes payload hash, record hash, and chain linkage." }
+  ],
+  "public_endpoints": [
+    {
+      "method": "GET",
+      "path": "/api/health",
+      "description": "Service health check."
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/stats",
+      "description": "Aggregate public statistics: verified sample count, regulatory exceedances, 14-day Water Risk Index trend, top violated parameters, and open civic tickets."
+    },
+    {
+      "method": "GET",
+      "path": "/api/analytics/model-diagnostics",
+      "description": "ML ensemble diagnostics: ROC-AUC, F1, Brier score, accuracy, calibration curve, and missingness-resilience tiers (0-80% missing features)."
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/verify/{record_id}",
+      "description": "Safe public verification payload for a sealed inspection record. Returns hashes, severity tier, regulatory violations, and chain-verification checks. Contains no personal data and requires no authentication."
+    }
+  ],
+  "capabilities": [
+    "Optical water inspection (Forel-Ule index, turbidity, algal bloom, oil sheen, test-strip pads)",
+    "Chemical telemetry screening against WHO/BIS/EPA/CPCB limits with hard-rule overrides",
+    "Water Risk Index fusion scoring (SAFE/ADVISORY/WARNING/CRITICAL)",
+    "SHA-256 hash-chained civic ledger with independent public verification",
+    "Citizen civic escalation tickets with authority routing and SLA tracking",
+    "Researcher batch CSV screening, spatial analytics, and what-if simulation",
+    "Administrator AI router governance, model arena, and regulatory policy control"
+  ]
+}

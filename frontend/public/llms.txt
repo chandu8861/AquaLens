@@ -1,0 +1,31 @@
+# AquaLens
+
+> AquaLens is a verifiable water intelligence platform aligned with UN SDG 6 (Clean Water and Sanitation), with supporting links to SDG 3 (Good Health), SDG 11 (Sustainable Cities), and SDG 14 (Life Below Water). It combines deterministic OpenCV optical analysis, a calibrated machine-learning ensemble, and a WHO / BIS IS 10500:2012 / US EPA / CPCB regulatory engine to assess drinking-water safety from a photograph and chemical parameters. Every inspection is sealed into a SHA-256 hash-chained civic ledger, so any citizen, researcher, or water authority can independently verify a result — no login required.
+
+## Platform Overview
+
+- Optical inspection: Forel-Ule index (1–21), turbidity estimate, algal bloom and oil-sheen detection, and test-strip pad readings from a single water photograph.
+- Chemical telemetry: pH, turbidity, TDS, electrical conductivity, nitrate, fluoride, arsenic, chloride, dissolved oxygen, and trihalomethanes checked against WHO, BIS IS 10500:2012, US EPA, and CPCB limits with hard-rule overrides for critical exceedances.
+- Fusion risk score: a Water Risk Index (0–100) with SAFE / ADVISORY / WARNING / CRITICAL tiers, fused from optical and chemical evidence.
+- Verifiable records: each scan produces a hash-chained ledger entry and a PDF report with a QR code linking to a public verification page.
+- Civic escalations: citizens can escalate unsafe results to municipal water authorities with a tracked ticket lifecycle (OPEN → ACKNOWLEDGED → INVESTIGATING → RESOLVED).
+
+## Key Pages
+
+- [AquaLens home](/) — public landing page describing capabilities, why water monitoring matters, and the Citizen, Researcher, and Administrator workspaces.
+- [Why Water Matters](/mission) — the public-health case for early, verifiable water monitoring, with cited statistics and the Capture → Verify → Triage → Escalate workflow.
+- [Sign in](/login) — workspace sign-in for citizens, researchers, and administrators, including guided demo credentials.
+- [Verify a scan](/verify) — public, no-login verification of any sealed inspection by record ID; recomputes the payload hash, record hash, and chain linkage and reports tamper evidence.
+
+## Workspaces
+
+- Citizen — multimodal water scanner, personal inspection history, nearby-alert safety guidance, and civic escalation to local water authorities.
+- Researcher — batch CSV lab for multi-site screening, spatial risk analytics, what-if parameter simulation, and a model calibration laboratory with imputation-resilience and calibration diagnostics.
+- Administrator — AI provider vault and router governance, model arena comparisons, user and role management, regulatory policy configuration, civic governance, and audit ledger oversight.
+
+## Public API
+
+- `GET /api/health` — service health check.
+- `GET /api/public/stats` — aggregate public statistics: verified samples, regulatory exceedances, 14-day risk trend, top violated parameters, and open civic tickets.
+- `GET /api/analytics/model-diagnostics` — ensemble diagnostics: ROC-AUC, F1, Brier score, calibration curve, and missingness-resilience results.
+- `GET /api/public/verify/{record_id}` — safe public verification payload for a sealed inspection (no personal data).

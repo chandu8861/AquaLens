@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { font-family: Inter, system-ui, sans-serif; }
+  body { @apply bg-[#F8FAFC] text-slate-900 dark:bg-abyss dark:text-slate-100 antialiased; font-variant-numeric: tabular-nums; }
+  h1, h2, h3 { font-family: "Plus Jakarta Sans", Inter, system-ui, sans-serif; letter-spacing: -0.025em; }
+}
+
+@layer components {
+  .card { @apply rounded-2xl border border-[#E2E8F0] bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] dark:bg-[#111114] dark:border-white/[0.08] dark:shadow-none; }
+  .card-pad { @apply card p-5; }
+  .btn-primary { @apply inline-flex items-center gap-2 rounded-xl bg-[#0F172A] px-4 py-2.5 text-sm font-semibold text-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] hover:bg-[#1E293B] disabled:opacity-50 transition-colors; }
+  .btn-ghost { @apply inline-flex items-center gap-2 rounded-xl border border-slate-300 dark:border-slate-700 px-4 py-2.5 text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-50 transition; }
+  .input { @apply w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-sky-600 dark:text-slate-100; }
+  .sim-range { -webkit-appearance: none; appearance: none; height: 6px; border-radius: 9999px; background: #E2E8F0; outline: none; cursor: pointer; }
+  .dark .sim-range { background: rgba(255, 255, 255, 0.12); }
+  .sim-range::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 18px; height: 18px; border-radius: 9999px; background: #fff; border: 2px solid #0284C7; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.18); cursor: grab; }
+  .sim-range::-moz-range-thumb { width: 18px; height: 18px; border-radius: 9999px; background: #fff; border: 2px solid #0284C7; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.18); cursor: grab; }
+  .sim-range::-moz-range-track { height: 6px; border-radius: 9999px; background: transparent; }
+  .label { @apply block text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400 mb-1; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-bold; }
+  .nav-item { @apply flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-sky-600/10 hover:text-sky-700 dark:hover:text-sky-300 transition cursor-pointer; }
+  .nav-item-active { @apply bg-sky-600/15 text-sky-700 dark:text-sky-300 font-semibold; }
+}
+
+@keyframes laserSweep {
+  0% { top: 0%; opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { top: 100%; opacity: 0; }
+}
+.laser-line {
+  animation: laserSweep 1.6s ease-in-out infinite;
+  box-shadow: 0 0 18px 4px rgba(2, 132, 199, 0.8);
+}
+
+@keyframes markerPulse {
+  0% { box-shadow: 0 0 0 0 rgba(2, 132, 199, 0.55); }
+  70% { box-shadow: 0 0 0 14px rgba(6, 182, 212, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(6, 182, 212, 0); }
+}
+.sev-dot { width: 18px; height: 18px; border-radius: 9999px; border: 2.5px solid #fff; animation: markerPulse 1.8s infinite; }
+.sev-SAFE { background: #10b981; }
+.sev-ADVISORY { background: #f59e0b; }
+.sev-WARNING { background: #f97316; }
+.sev-CRITICAL { background: #ef4444; }
+.sev-pin-wrap { background: transparent; border: none; }
+.sev-pin { position: relative; filter: drop-shadow(0 3px 5px rgba(0,0,0,.35)); }
+.sev-pin::after { content: ""; position: absolute; left: 50%; top: 62%; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 9999px; background: currentColor; opacity: .25; animation: sev-ping 2.2s cubic-bezier(0,0,.2,1) infinite; pointer-events: none; }
+.sev-pin.sev-SAFE { color: #10B981; } .sev-pin.sev-ADVISORY { color: #F59E0B; }
+.sev-pin.sev-WARNING { color: #F97316; } .sev-pin.sev-CRITICAL { color: #EF4444; }
+@keyframes sev-ping { 0% { transform: scale(.35); opacity: .45; } 75%, 100% { transform: scale(1.15); opacity: 0; } }
+
+.leaflet-container { border-radius: 1rem; font-family: Inter, sans-serif; z-index: 0; }
+/* Dark-mode street tiles: crisp invert filter on OSM raster (street layer only, never satellite). */
+.dark .dark-tiles .leaflet-tile-pane { filter: brightness(0.82) invert(1) contrast(1.05) hue-rotate(200deg) saturate(0.35); }
